@@ -1,0 +1,87 @@
+# Grocery list — Week of Nov 28, 2026
+
+Consolidated list for all 14 recipes (7 breakfasts + 7 dinners). Serves 4 per dinner unless noted.
+
+## Produce
+- Bananas — 4 (overnight oats 1 + waffles 1 + yogurt bowl topping, plus 1 spare)
+- Mixed berries — 2 cups total (yogurt bowl: strawberries, blueberries, raspberries; frozen works)
+- Sweet potatoes — 4 total (hash 2 + pork tenderloin 2)
+- Bell peppers — 5 total (hash 1 + fajitas 3 + stir-fry 1)
+- Onions — 5 total (hash 1 + fajitas 1 + chicken & rice 1 + stir-fry 1 + enchilada rice 1)
+- Garlic — 2 heads
+- Limes — 2 (fajitas)
+- Avocados — 2 (enchilada soup topping + spare)
+- Baby spinach — 2 cups (shrimp pasta)
+- Brussels sprouts — 1 lb (pork tenderloin)
+- Green beans — 1 lb (miso salmon)
+- Carrots — 2 (chicken & rice, shredded) + 2 julienned (stir-fry)
+- Celery — 3 stalks (chicken & rice)
+- Jalapeño — 1 (enchilada soup rice)
+- Fresh cilantro — 1 bunch (enchilada soup)
+- Green onions — 1 bunch (stir-fry)
+- Fresh rosemary & thyme — 1 small bunch each (pork tenderloin)
+- Salsa — 1 jar (breakfast burritos)
+
+## Meat & Seafood
+- Turkey breakfast sausage — 1 lb (breakfast burritos)
+- Chicken sausage links — 4 (breakfast hash)
+- Turkey bacon — 6 strips (breakfast wrap)
+- Chicken breasts — 3 lb total (fajitas 1½ lb + enchilada soup 1½ lb)
+- Chicken cutlets — 1½ lb (creamy chicken & rice)
+- Pork tenderloin — 1½ lb
+- Salmon fillets — 4 (miso salmon)
+- Shrimp, peeled & deveined — 1 lb (shrimp pasta)
+- Flank steak — 1 lb (beef stir-fry)
+
+## Dairy & Eggs
+- Eggs — 18 total (burritos 8 + wrap 2 + waffles 2 + hash 4, plus 2 spare)
+- Liquid egg whites — 1 carton (¾ cup, breakfast wrap)
+- Milk — 1 quart (overnight oats, mug cake, waffles)
+- Nonfat Greek yogurt — 1 large tub (overnight oats ½ cup + yogurt bowl 1 cup + burritos ¼ cup)
+- Butter — 1 stick (shrimp pasta + miso salmon)
+- Heavy cream — 1½ cups total (shrimp pasta 1 cup + chicken & rice ½ cup)
+- Shredded cheese — 2 cups total (burritos 1 cup + wrap ½ cup + fajita topping ½ cup)
+- Shredded Mexican cheese blend — 1 cup (enchilada soup)
+- Grated Parmesan — ¾ cup total (shrimp pasta ½ cup + chicken & rice ¼ cup)
+- Sour cream — 1 small tub (fajitas + enchilada soup)
+
+## Frozen
+- None this week — everything fresh. (Frozen mixed berries work for the yogurt bowl if fresh are pricey.)
+
+## Pantry (buy if you don't have it)
+- Rolled oats — 2 cups (overnight oats ⅓ cup + mug cake ¼ cup + waffles 1 cup)
+- Vanilla protein powder — 1 container (overnight oats + mug cake + waffles)
+- Chia seeds — 1 bag (overnight oats)
+- Cocoa powder — 1 container (mug cake)
+- Peanut butter — 1 jar (mug cake topping)
+- Peanut butter powder — 1 container, optional (waffles)
+- Almond butter — 1 jar (yogurt bowl)
+- Hemp seeds — 1 bag (yogurt bowl)
+- Chopped walnuts — 1 bag (overnight oats)
+- Chopped peanuts — 1 small bag (yogurt bowl)
+- Maple syrup — 1 bottle (mug cake + waffles)
+- Honey — 1 bottle (miso salmon)
+- Vanilla extract — 1 bottle (overnight oats)
+- Cinnamon — 1 bottle (overnight oats + waffles)
+- Flour tortillas — 1 pack large (5, burritos) + 1 pack small (2, wraps)
+- Corn tortillas — 1 pack (6, enchilada soup)
+- Fusilli — 1 box (12 oz, shrimp pasta)
+- Rice noodles — 1 box (8 oz, beef stir-fry)
+- Long-grain rice — 2½ cups (chicken & rice 1½ + enchilada rice 1)
+- Sun-dried tomatoes — 1 jar (½ cup, shrimp pasta)
+- Red enchilada sauce — 1 can (19 oz)
+- Black beans, canned — 1 can (enchilada soup)
+- Chicken broth — 1 carton (3 cups, chicken & rice)
+- Taco seasoning — 1 packet (burritos)
+- Fajita seasoning — 1 packet (fajitas)
+- Miso paste — 1 tub (salmon)
+- Soy sauce — 1 bottle (miso salmon + stir-fry)
+- Rice vinegar — 1 bottle (miso salmon)
+- Sesame oil — 1 bottle (stir-fry)
+- Sesame seeds — 1 bag (miso salmon)
+- Smoked paprika — 1 bottle (hash + shrimp pasta)
+- Turmeric — 1 bottle (chicken & rice)
+- Dijon mustard — 1 jar (pork tenderloin)
+
+## Check your pantry (assumed on hand)
+- Olive oil, salt, pepper, cooking oil/butter for the pan, garlic powder, onion powder, baking powder
