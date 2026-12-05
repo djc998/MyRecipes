@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grocery list — Week of Dec 5, 2026 — Easy Dad Recipes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #ffffff; color: #22252A; padding: 16px; line-height: 1.5; }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  h1 { font-family: "Great Vibes", cursive; font-weight: 400; font-size: 2.6rem; line-height: 1.15; margin: 8px 0 4px; }
+  .sub { color: #6b6b6b; font-size: 0.95rem; margin-bottom: 18px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+  .controls button { background: #E8710A; color: #fff; border: none; border-radius: 999px; padding: 9px 16px; font: inherit; font-weight: 600; cursor: pointer; }
+  .controls button.secondary { background: #fff; color: #E8710A; border: 1px solid #E8710A; }
+  .group { background: #fff; border: 1px solid #F3E9DF; border-radius: 16px; padding: 16px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); }
+  .group h2 { font-size: 1.05rem; margin-bottom: 8px; color: #E8710A; text-transform: uppercase; letter-spacing: 0.04em; }
+  .item { display: flex; gap: 10px; align-items: flex-start; padding: 7px 0; border-top: 1px solid #F3EDE6; cursor: pointer; font-size: 0.95rem; }
+  .item:first-of-type { border-top: none; }
+  .item input { width: 20px; height: 20px; margin-top: 1px; flex-shrink: 0; accent-color: #E8710A; }
+  .item.is-checked span { font-weight: 600; }
+  @media print {
+    body { background: #fff; padding: 0; }
+    nav, .controls, footer, .sub { display: none !important; }
+    .group { box-shadow: none; padding: 8px 0; margin-bottom: 0; }
+    body.checked-only .item:not(.is-checked) { display: none !important; }
+    body.checked-only .group:has(.item.is-checked) { display: block; }
+    body.checked-only .group:not(:has(.item.is-checked)) { display: none !important; }
+  }
+
+  .nav { display: flex; gap: 16px; flex-wrap: wrap; font-weight: 700; margin: 6px 0 16px; }
+  .nav a { color: #22252A; text-decoration: none; }
+  .nav a:hover { color: #E8710A; text-decoration: underline; }
+  .sitefoot { background: #222222; color: #ffffff; text-align: center; font-size: 0.85rem; line-height: 1.6; margin: 28px 0 12px; padding: 20px 16px 22px; border-radius: 16px; }
+  .sitefoot .domain { color: #E8710A; font-weight: 800; font-size: 1.1rem; }
+  .sitefoot a { color: #ffffff; text-decoration: none; font-weight: 600; }
+  .sitefoot a:hover { color: #E8710A; }
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LTV659CLS0"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-LTV659CLS0');
+</script>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav"><a href="index.html">Home</a><a href="recipes/index.html">Recipes</a><a href="plan/index.html">Meal Plan</a><a href="articles/index.html">Articles</a><a href="index.html#about">About</a></nav>
+  <h1>🛒 Grocery list — Week of Dec 5, 2026</h1>
+  <p class="sub">Consolidated list for all 14 recipes (7 breakfasts + 7 dinners). Serves 4 per dinner unless noted. Check what you need, then print the list to bring to the store.</p>
+  <div class="controls">
+    <button id="check-all">Check all</button>
+    <button id="clear-all" class="secondary">Clear all</button>
+    <button id="print-all" class="secondary">🖨️ Print list</button>
+    <button id="print-checked" class="secondary">🖨️ Print checked only</button>
+  </div>
+  <div id="list">
+  <section class="group" data-group="Produce"><h2>Produce</h2>
+<label class="item"><input type="checkbox" data-i="0"><span>Mixed berries — 1 cup (pancakes; strawberries, blueberries, raspberries)</span></label>
+<label class="item"><input type="checkbox" data-i="1"><span>Raspberries — 1 cup (chia pudding)</span></label>
+<label class="item"><input type="checkbox" data-i="2"><span>Baby spinach — 6 cups total (egg cups 2 + cottage toast a handful + baked ziti 2 + turkey skillet 2)</span></label>
+<label class="item"><input type="checkbox" data-i="3"><span>Green onions — 2 bunches (egg cups 3 + fried rice 2)</span></label>
+<label class="item"><input type="checkbox" data-i="4"><span>Avocados — 2 (salmon toast 1 + shrimp tacos 1)</span></label>
+<label class="item"><input type="checkbox" data-i="5"><span>Lemons — 4 (salmon toast 1 + garlic chicken 1 + shawarma 1 + piccata 2)</span></label>
+<label class="item"><input type="checkbox" data-i="6"><span>Limes — 2 (shrimp tacos 1 + turkey skillet 1)</span></label>
+<label class="item"><input type="checkbox" data-i="7"><span>Tomatoes — 1 large (cottage toast) + cherry tomatoes — 2 cups (shawarma)</span></label>
+<label class="item"><input type="checkbox" data-i="8"><span>Cucumbers — 2 (shawarma + tzatziki)</span></label>
+<label class="item"><input type="checkbox" data-i="9"><span>Red onion — 1 (shawarma)</span></label>
+<label class="item"><input type="checkbox" data-i="10"><span>Onions — 2 (stuffed peppers 1 + turkey skillet 1)</span></label>
+<label class="item"><input type="checkbox" data-i="11"><span>Garlic — 2 heads</span></label>
+<label class="item"><input type="checkbox" data-i="12"><span>Zucchini — 1 (stuffed peppers)</span></label>
+<label class="item"><input type="checkbox" data-i="13"><span>Bell peppers — 5 total (stuffed peppers 4 + turkey skillet 1)</span></label>
+<label class="item"><input type="checkbox" data-i="14"><span>Jalapeño — 1 (shrimp tacos)</span></label>
+<label class="item"><input type="checkbox" data-i="15"><span>Shredded green cabbage — 2 cups (shrimp tacos)</span></label>
+<label class="item"><input type="checkbox" data-i="16"><span>Baby potatoes — 1½ lb (garlic chicken)</span></label>
+<label class="item"><input type="checkbox" data-i="17"><span>Green beans — 1 lb (garlic chicken)</span></label>
+<label class="item"><input type="checkbox" data-i="18"><span>Sweet potatoes — 2 (turkey skillet)</span></label>
+<label class="item"><input type="checkbox" data-i="19"><span>Fresh dill — 1 small bunch (salmon toast)</span></label>
+<label class="item"><input type="checkbox" data-i="20"><span>Fresh parsley — 1 bunch (piccata orzo)</span></label>
+<label class="item"><input type="checkbox" data-i="21"><span>Fresh cilantro — 1 bunch (shrimp tacos)</span></label>
+<label class="item"><input type="checkbox" data-i="22"><span>Fresh rosemary &amp; thyme — 1 small bunch each (garlic chicken)</span></label></section>
+<section class="group" data-group="Meat &amp; Seafood"><h2>Meat &amp; Seafood</h2>
+<label class="item"><input type="checkbox" data-i="0"><span>Chicken breasts — 3 lb total (garlic chicken 1½ lb + piccata orzo 1½ lb)</span></label>
+<label class="item"><input type="checkbox" data-i="1"><span>Chicken thighs — 1½ lb (shawarma)</span></label>
+<label class="item"><input type="checkbox" data-i="2"><span>Ground turkey — 2½ lb total (fried rice ½ lb + stuffed peppers 1 lb + turkey skillet 1 lb)</span></label>
+<label class="item"><input type="checkbox" data-i="3"><span>Turkey sausage — 1 lb (baked ziti)</span></label>
+<label class="item"><input type="checkbox" data-i="4"><span>Smoked salmon — 4 oz (salmon toast)</span></label>
+<label class="item"><input type="checkbox" data-i="5"><span>Shrimp, peeled &amp; deveined — 1 lb (shrimp tacos)</span></label></section>
+<section class="group" data-group="Dairy &amp; Eggs"><h2>Dairy &amp; Eggs</h2>
+<label class="item"><input type="checkbox" data-i="0"><span>Eggs — 18 total (pancakes 2 + egg cups 6 + salmon toast 2 + cottage toast 2 + fried rice 4, plus 2 spare)</span></label>
+<label class="item"><input type="checkbox" data-i="1"><span>Milk — 1 quart (chia pudding 1 cup + pancakes, if needed)</span></label>
+<label class="item"><input type="checkbox" data-i="2"><span>Almond milk — ½ cup (smoothie bowl)</span></label>
+<label class="item"><input type="checkbox" data-i="3"><span>Nonfat Greek yogurt — 1 large tub (pancakes 1 cup + chia pudding ½ cup + smoothie bowl 1 cup + tzatziki 1 cup + shrimp taco sauce ½ cup)</span></label>
+<label class="item"><input type="checkbox" data-i="4"><span>Cottage cheese — 2 cups total (egg cups 1 + cottage toast 1)</span></label>
+<label class="item"><input type="checkbox" data-i="5"><span>Feta — ½ cup, crumbled (egg cups)</span></label>
+<label class="item"><input type="checkbox" data-i="6"><span>Ricotta — 15 oz (baked ziti)</span></label>
+<label class="item"><input type="checkbox" data-i="7"><span>Shredded mozzarella — 3 cups total (stuffed peppers 1 + baked ziti 2)</span></label>
+<label class="item"><input type="checkbox" data-i="8"><span>Grated Parmesan — ¼ cup (piccata orzo)</span></label>
+<label class="item"><input type="checkbox" data-i="9"><span>Butter — 1 stick (garlic chicken 4 tbsp + piccata 4 tbsp)</span></label>
+<label class="item"><input type="checkbox" data-i="10"><span>Sourdough bread — 1 loaf (salmon toast 2 slices + cottage toast 2 slices, plus spare)</span></label></section>
+<section class="group" data-group="Frozen"><h2>Frozen</h2>
+<label class="item"><input type="checkbox" data-i="0"><span>Frozen blueberries — 2 cups (smoothie bowl)</span></label>
+<label class="item"><input type="checkbox" data-i="1"><span>Frozen mango chunks — 1 cup (smoothie bowl)</span></label>
+<label class="item"><input type="checkbox" data-i="2"><span>Frozen mixed vegetables — 1 cup (breakfast fried rice)</span></label></section>
+<section class="group" data-group="Pantry (buy if you don&#x27;t have it)"><h2>Pantry (buy if you don&#x27;t have it)</h2>
+<label class="item"><input type="checkbox" data-i="0"><span>Rolled oats — 1 cup (pancakes)</span></label>
+<label class="item"><input type="checkbox" data-i="1"><span>Vanilla protein powder — 1 container (pancakes + smoothie bowl)</span></label>
+<label class="item"><input type="checkbox" data-i="2"><span>Chocolate protein powder — 1 container (chia pudding)</span></label>
+<label class="item"><input type="checkbox" data-i="3"><span>Chia seeds — 1 bag (chia pudding)</span></label>
+<label class="item"><input type="checkbox" data-i="4"><span>Cocoa powder — 1 container (chia pudding)</span></label>
+<label class="item"><input type="checkbox" data-i="5"><span>Maple syrup — 1 bottle (pancakes + chia pudding)</span></label>
+<label class="item"><input type="checkbox" data-i="6"><span>Almond butter — 1 jar (smoothie bowl)</span></label>
+<label class="item"><input type="checkbox" data-i="7"><span>Granola — 1 bag (smoothie bowl)</span></label>
+<label class="item"><input type="checkbox" data-i="8"><span>Sliced almonds — 1 bag (smoothie bowl)</span></label>
+<label class="item"><input type="checkbox" data-i="9"><span>Soy sauce — 1 bottle (fried rice)</span></label>
+<label class="item"><input type="checkbox" data-i="10"><span>Sesame oil — 1 bottle (fried rice)</span></label>
+<label class="item"><input type="checkbox" data-i="11"><span>Everything bagel seasoning — 1 jar (salmon toast + cottage toast)</span></label>
+<label class="item"><input type="checkbox" data-i="12"><span>Rice — 2 cups dry (fried rice 3 cups cooked + shawarma bowls 2 cups cooked)</span></label>
+<label class="item"><input type="checkbox" data-i="13"><span>Quinoa — 1 cup (stuffed peppers)</span></label>
+<label class="item"><input type="checkbox" data-i="14"><span>Orzo — 1 box (12 oz, piccata)</span></label>
+<label class="item"><input type="checkbox" data-i="15"><span>Ziti — 1 box (12 oz, baked ziti)</span></label>
+<label class="item"><input type="checkbox" data-i="16"><span>Marinara sauce — 24 oz (baked ziti)</span></label>
+<label class="item"><input type="checkbox" data-i="17"><span>Diced tomatoes, canned — 1 can (14 oz, stuffed peppers)</span></label>
+<label class="item"><input type="checkbox" data-i="18"><span>Black beans, canned — 1 can (15 oz, turkey skillet)</span></label>
+<label class="item"><input type="checkbox" data-i="19"><span>Chicken broth — 1 carton (½ cup, piccata)</span></label>
+<label class="item"><input type="checkbox" data-i="20"><span>Capers — 1 jar (piccata)</span></label>
+<label class="item"><input type="checkbox" data-i="21"><span>Corn tortillas — 1 pack small (8, shrimp tacos)</span></label>
+<label class="item"><input type="checkbox" data-i="22"><span>Pita — 1 pack (shawarma bowls)</span></label>
+<label class="item"><input type="checkbox" data-i="23"><span>Shawarma seasoning — cumin, paprika, turmeric (shawarma; or 1 packet shawarma spice)</span></label>
+<label class="item"><input type="checkbox" data-i="24"><span>Chili powder — 1 bottle (turkey skillet + shrimp tacos)</span></label>
+<label class="item"><input type="checkbox" data-i="25"><span>Cumin — 1 bottle (turkey skillet + shrimp tacos + shawarma)</span></label>
+<label class="item"><input type="checkbox" data-i="26"><span>Italian herbs — 1 bottle (stuffed peppers + baked ziti)</span></label></section>
+<section class="group" data-group="Check your pantry (assumed on hand)"><h2>Check your pantry (assumed on hand)</h2>
+<label class="item"><input type="checkbox" data-i="0"><span>Olive oil, salt, pepper, cooking oil/butter for the pan, garlic powder, onion powder, baking powder, flour, honey, vanilla extract, cinnamon</span></label></section>
+  </div>
+  <footer class="sitefoot">Get the full recipe card at<br><span class="domain">easydadrecipes.com</span><br>Easy Dad Recipes · <a href="https://easydadrecipes.substack.com/">Newsletter</a> · <a href="https://www.instagram.com/easydadrecipes">Instagram</a> · <a href="https://www.youtube.com/@easydadrecipes">YouTube</a><br><a href="privacy.html">Privacy Policy</a> · <a href="about.html">About</a> · <a href="contact.html">Contact</a> · <a href="terms.html">Terms</a></footer>
+</div>
+<script>(function(){
+  var key = "grocery:" + "grocery-list-2026-12-05.md";
+  var boxes = Array.prototype.slice.call(document.querySelectorAll(".item input"));
+  function save() {
+    var checked = boxes.filter(function(b) { return b.checked; }).map(function(b) {
+      return b.closest(".group").getAttribute("data-group") + "|" + b.getAttribute("data-i");
+    });
+    try { localStorage.setItem(key, JSON.stringify(checked)); } catch (e) {}
+  }
+  function applyState() {
+    boxes.forEach(function(b) {
+      b.closest(".item").classList.toggle("is-checked", b.checked);
+    });
+  }
+  try {
+    var saved = JSON.parse(localStorage.getItem(key) || "[]");
+    boxes.forEach(function(b) {
+      var id = b.closest(".group").getAttribute("data-group") + "|" + b.getAttribute("data-i");
+      if (saved.indexOf(id) !== -1) b.checked = true;
+    });
+  } catch (e) {}
+  applyState();
+  boxes.forEach(function(b) {
+    b.addEventListener("change", function() { applyState(); save(); });
+  });
+  document.getElementById("check-all").onclick = function() {
+    boxes.forEach(function(b) { b.checked = true; }); applyState(); save();
+  };
+  document.getElementById("clear-all").onclick = function() {
+    boxes.forEach(function(b) { b.checked = false; }); applyState(); save();
+  };
+  document.getElementById("print-all").onclick = function() {
+    document.body.classList.remove("checked-only"); window.print();
+  };
+  document.getElementById("print-checked").onclick = function() {
+    document.body.classList.add("checked-only"); window.print();
+  };
+  window.addEventListener("afterprint", function() {
+    document.body.classList.remove("checked-only");
+  });
+})();</script>
+</body>
+</html>
